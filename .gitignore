@@ -1,0 +1,11 @@
+# Fichiers compilés
+*.o
+*.out
+a.out
+
+# Exécutables
+mon_programme
+
+# DS Store (macOS)
+.DS_Store
+
